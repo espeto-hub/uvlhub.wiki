@@ -169,9 +169,9 @@ Usamos GitHub project para gestionar la realización de las tareas.
 
 
 ### Mensajes de _commits_
-Utilizamos en todo momento conventional commits sin parentesis.
+Utilizamos en todo momento _Conventional commits_ sin paréntesis.
 
-En cuanto a las tareas de documntación se harán directamente en 'main' para evitar creación de ramas y _pull request_.
+En cuanto a las tareas de documentación se harán directamente en este apartado _Wiki_ para evitar creación de ramas y _pull request_ inncsarias.
 
 Optamos por el inglés como idioma oficial para redactar los mensajes.
 
