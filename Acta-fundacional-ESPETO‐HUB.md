@@ -1,4 +1,3 @@
-
 # ESPETO-HUB
 - **Nombre del Proyecto**: espeto-hub
 - **Fecha de Inicio**: 05/11/2024
@@ -57,7 +56,11 @@
     - [Estado de _issues_](#estado-de-issues)
     - [Prioridad de _issues_](#prioridad-de-issues)
     - [Nomenclatura de _issues_](#nomenclatura-de-issues)
-5. [Declaración de compromisos](#5-declaración-de-compromisos)
+5. [Gestión de pruebas](#5-gestión-de-pruebas)
+    - [Test Unitarios](#test-unitarios)
+    - [Test Selenium](#test-selenium)
+    - [Test Locust](#test-locust)
+6. [Declaración de compromisos](#6-declaración-de-compromisos)
 
 ---
 
@@ -270,7 +273,118 @@ Agrega cualquier otro contexto o capturas de pantalla sobre la solicitud de func
 
 ---
 
-## 5. Declaración de compromisos
+## 5. Gestión de pruebas
+### Test Unitarios
+```python
+# test_mi_funcion.py
+
+import pytest
+# Asegúrate de importar la función o módulo que quieres probar
+from mi_modulo import mi_funcion
+
+
+# Datos de prueba (fixtures)
+@pytest.fixture
+def datos_de_prueba():
+    # Prepara los datos necesarios para tus pruebas
+    return {
+        "entrada": 5,
+        "salida_esperada": 10,
+    }
+
+
+# Test de una función simple
+def test_mi_funcion_con_datos_validos(datos_de_prueba):
+    # Prueba un caso con entrada válida
+    resultado = mi_funcion(datos_de_prueba["entrada"])
+    assert resultado == datos_de_prueba["salida_esperada"], f"Esperado {datos_de_prueba['salida_esperada']} pero obtuvimos {resultado}"
+
+
+# Test de un caso límite o error
+def test_mi_funcion_con_entrada_invalida():
+    # Prueba un caso con entrada no válida
+    with pytest.raises(ValueError):
+        mi_funcion(-1)
+
+
+# Test de otro escenario
+def test_mi_funcion_con_otro_caso():
+    # Otro ejemplo de prueba
+    assert mi_funcion(3) == 6, "La salida esperada es 6"
+    
+
+# Test con valores dinámicos, por ejemplo, usando parametrización
+@pytest.mark.parametrize("entrada, salida_esperada", [
+    (1, 2),
+    (2, 4),
+    (3, 6),
+])
+def test_mi_funcion_parametrizada(entrada, salida_esperada):
+    resultado = mi_funcion(entrada)
+    assert resultado == salida_esperada, f"Esperado {salida_esperada} pero obtuvimos {resultado}"
+```
+
+### Test Selenium
+```python
+# Segun necesidad
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.common.keys import Keys
+from selenium.webdriver.chrome.service import Service
+from webdriver_manager.chrome import ChromeDriverManager
+
+def test():
+
+    driver = initialize_driver()
+
+    try:
+         pass
+
+    except NoSuchElementException:
+            raise AssertionError('Test failed!')
+
+    finally:
+        # Close the browser
+        close_driver(driver)
+
+# Call the test function
+test()
+
+```
+
+### Test Locust
+```python
+from locust import HttpUser, TaskSet, task, between
+
+class UserBehavior(TaskSet):
+    @task
+    def get_example(self):
+        """
+        Simula una solicitud GET a un endpoint.
+        """
+        response = self.client.get("/example")
+        if response.status_code != 200:
+            response.failure(f"GET /example falló con status {response.status_code}")
+
+    @task
+    def post_example(self):
+        """
+        Simula una solicitud POST a un endpoint.
+        """
+        payload = {"key": "value"}
+        response = self.client.post("/example", json=payload)
+        if response.status_code != 201:
+            response.failure(f"POST /example falló con status {response.status_code}")
+
+class WebsiteUser(HttpUser):
+    tasks = [UserBehavior]
+    wait_time = between(1, 5)  # Tiempo de espera entre solicitudes (en segundos).
+    host = "http://localhost:8000"  # Cambiar al host del sistema bajo prueba.
+```
+
+
+
+## 6. Declaración de compromisos
 
 Con la publicación de este acta, los miembros del equipo espeto-hub afirman haber leído y comprendido todos los acuerdos y compromisos establecidos en este documento, y se comprometen a cumplir con las responsabilidades acordadas.
 
