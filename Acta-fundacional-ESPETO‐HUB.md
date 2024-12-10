@@ -22,6 +22,7 @@
 | :----- | :------------- | :----------------- |
 |06/11/2024	| Francisco Pérez Lázaro| Creación del documento del proyecto |
 |28/11/2024	| Francisco Pérez Lázaro| Actualización y renombramiento del documento	|
+|10/12/2024	| Francisco Pérez Lázaro| Insertando Estructuras para Plan de pruebas	|
 
 ### Enlaces de interés:
 - **Repositorio de código:** https://github.com/davidgonmar/uvlhub-egc
