@@ -199,8 +199,8 @@ El responsable de una tarea será quien cree sus propias pull requests. Además,
 Seguiremos el estándar semántico de versionado para el producto, que consta de tres números: MAJOR.MINOR.PATCH, precedidos por una 'v' (por ejemplo, v1.2.3).
 
 - **MAJOR:** incrementado al cambiar de milestone. Normalmente esto englobará las nuevas funcionalidades. Por tanto, si estamos en la milestone 2 y pasamos a la 3, la versión se actualizará a v3.0.0.
-- **MINOR:** incrementado cuando se añaden funcionalidades. Normalmente esto englobará los WIs.
-- **PATCH:** incrementado cuando se realizan correcciones de errores compatibles con versiones anteriores. Normalmente esto englobará las incidencias.
+- **MINOR:** incrementado cuando se añaden funcionalidades. Normalmente esto englobará los WIs e incidencias grandes.
+- **PATCH:** incrementado cuando se realizan correcciones de errores compatibles con versiones anteriores. Normalmente esto englobará las incidencias pequeñas.
 
 Por ejemplo, si la versión actual es v1.2.3 y se añade una nueva funcionalidad, la versión se actualizará a v1.3.0. Si posteriormente se corrige un error, la versión se actualizará a v1.3.1.
 
