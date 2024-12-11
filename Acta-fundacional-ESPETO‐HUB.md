@@ -172,7 +172,7 @@ Usamos GitHub project para gestionar la realización de las tareas.
 ### Mensajes de _commits_
 Utilizamos en todo momento _Conventional commits_ sin paréntesis.
 
-En cuanto a las tareas de documentación se harán directamente en este apartado _Wiki_ para evitar creación de ramas y _pull request_ inncsarias.
+En cuanto a las tareas de documentación se harán directamente en este apartado _Wiki_ para evitar creación de ramas y _pull request_ innecesarias.
 
 Optamos por el inglés como idioma oficial para redactar los mensajes.
 
@@ -193,10 +193,16 @@ This feature includes login and logout functionality with JWT. It also provides 
 
 ```
 ### Cierre de tareas: merge de _pull requests_ y eliminación de ramas
-El responsable de una tarea será quien cree sus propias pull requests. Además, seleccionará a un miembro del equipo como revisor, quien se encargará de evaluar la calidad del contenido y verificar que cumpla con los requisitos establecidos. Esta persona revisora deberá cerrar la tarea añadiendo en el comentario: Closses <#nºissue> para que actualice su estado a 'Done' automaticamente en el proyecto.
+El responsable de una tarea será quien cree sus propias pull requests. Además, seleccionará a un miembro del equipo como revisor, quien se encargará de evaluar la calidad del contenido y verificar que cumpla con los requisitos establecidos. Esta persona revisora deberá cerrar la tarea añadiendo en el comentario: Closes <#nºissue> para que actualice su estado a 'Done' automaticamente en el proyecto.
 
 ### Versionado del producto
-Cada imagen publicada utiliza el esquema de versionado MX, donde M indica el Milestone y X el número de la versión. Este flujo asegura que cada release esté correctamente versionada y disponible en el registro de Docker para su despliegue.
+Seguiremos el estándar semántico de versionado para el producto, que consta de tres números: MAJOR.MINOR.PATCH, precedidos por una 'v' (por ejemplo, v1.2.3).
+
+- **MAJOR:** incrementado al cambiar de milestone. Normalmente esto englobará las nuevas funcionalidades. Por tanto, si estamos en la milestone 2 y pasamos a la 3, la versión se actualizará a v3.0.0.
+- **MINOR:** incrementado cuando se añaden funcionalidades. Normalmente esto englobará los WIs.
+- **PATCH:** incrementado cuando se realizan correcciones de errores compatibles con versiones anteriores. Normalmente esto englobará las incidencias.
+
+Por ejemplo, si la versión actual es v1.2.3 y se añade una nueva funcionalidad, la versión se actualizará a v1.3.0. Si posteriormente se corrige un error, la versión se actualizará a v1.3.1.
 
 ---
 
