@@ -91,6 +91,6 @@ Total de tiempo empleado en reuniones virtuales: 1h 0m
 - Tener los WI para el viernes 13
 - Nuevo esquema de versionado:
   - Semantic versioning en formato `vX.Y.Z` donde:
-    - `X` es el número de versión mayor, que se incrementa al comenzar una milestone
-    - `Y` es el número de versión menor, que se incrementa al añadir un WI o una incidencia mayor
-    - `Z` es el número de versión de parche, que se incrementa al corregir una incidencia pequeña
+    - `X` es el número de versión mayor, que se incrementa al comenzar una milestone.
+    - `Y` es el número de versión menor, que se incrementa al añadir un WI.
+    - `Z` es el número de versión de parche, que se incrementa al corregir una incidencia.
