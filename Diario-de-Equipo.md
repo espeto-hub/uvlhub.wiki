@@ -8,11 +8,11 @@
 - Rodriguez Millán, Maria C.
 
 ## Resumen de total de reuniones empleadas en el equipo
-Total de reuniones: 5
-Total de reuniones presenciales: 4
-Total de reuniones virtuales: 1
-Total de tiempo empleado en reuniones presenciales: 1h 0m
-Total de tiempo empleado en reuniones virtuales: 1h 0m
+- Total de reuniones: 5
+- Total de reuniones presenciales: 4
+- Total de reuniones virtuales: 1
+- Total de tiempo empleado en reuniones presenciales: 1h 0m
+- Total de tiempo empleado en reuniones virtuales: 1h 0m
 
 ## Actas de reunión
 
