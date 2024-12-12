@@ -105,8 +105,8 @@
 - Documentación > Francisco
 - Recuperar notas de reunión perdidas > Francisco
 - Despliegue en Vagrant > quien pueda
-- Cambiar linter por formatter > quien quiera
-- Pre-hook de Conventional Commits > quien quiera
+- Cambiar linter por formatter > Francisco
+- Pre-hook de Conventional Commits > Francisco
 - Testing de Locust automatizado > quien quiera
 
 - Tener los WI para el viernes 13
