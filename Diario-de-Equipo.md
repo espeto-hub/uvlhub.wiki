@@ -30,6 +30,7 @@ Total de tiempo empleado en reuniones virtuales: 1h 0m
 - Creación de issues
 - Asignación de issues a miembros del equipo
 
+--- 
 ### 2024-11-19
 
 #### Asistentes
@@ -48,6 +49,7 @@ Total de tiempo empleado en reuniones virtuales: 1h 0m
 - Juan Pedro -> Codacy y empezar bot integration
 - María -> Tests Selenium fakenodo
 
+--- 
 ### 2024-11-28
 
 #### Asistentes
@@ -64,6 +66,25 @@ Total de tiempo empleado en reuniones virtuales: 1h 0m
 - Usar nomenclaturas revisadas y consistentes para commits, ramas, issues y PRs a partir de ahora
 - Por recomendación del profesor, no modificar aquellos commits, ramas, issues o PRs ya creados
 
+--- 
+### 2024-12-4
+
+#### Asistentes
+
+- Castillejo Vela, Manuel
+- Domínguez Moreno, Jose Gonzalo
+- Gálvez López, Juan Pedro
+- Pérez Lázaro, Francisco
+- Rodriguez Millán, Maria C.
+
+#### Acuerdos tomados
+- Establecer estructura y diseño de tests en el Acta fundacional > Francisco
+- Usar _test:_ en los mensajes de commits relacionados con tests
+- Hacer más test de carga en general
+- Empezar bot integration > Juan Pedro
+- Empezar advanced filtering > María
+
+--- 
 ### 2024-12-11 (seguimiento CI y CD)
 
 #### Asistentes
