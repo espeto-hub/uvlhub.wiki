@@ -40,3 +40,148 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
 | Pérez Lázaro, Francisco    | Cell 8   | 58   | +2272<br>-1395   | Cell 9   | Cell 9   | Cell 9   |
 | Rodriguez Millán, Maria C.   | Cell 8   | 29   | +897<br>-483   | Cell 9   | Cell 9   | Cell 9   |
 | **TOTAL**  | Cell 8   | 29   | +897<br>-483   | Cell 9   | Cell 9   | Cell 9   |
+
+
+
+
+
+
+
+# 5. Entorno de desarrollo
+
+
+#### Descripción general del entorno usado
+- **Flask:** un microframework escrito en Python que permite desarrollar aplicaciones web de manera rápida y eficiente. Altamente extensible y adecuado tanto para aplicaciones sencillas como para proyectos de gran escala. 
+
+- **Docker:** plataforma de virtualización ligera que permite empaquetar aplicaciones y sus dependencias en contenedores portátiles. Esto asegura que la aplicación se ejecute de manera consistente, sin importar el entorno de despliegue.
+    
+
+
+- **Mariadb:** base de datos relacional de código abierto, derivada de MySQL, conocida por su robustez, rendimiento y compatibilidad con múltiples entornos de desarrollo y producción. Es una opción ideal para aplicaciones que requieren alta disponibilidad y escalabilidad.
+
+## 5.1 Instalación local
+
+### Clona el repositorio
+```bash
+git clone <url-del-repositorio>
+cd <directorio-del-repositorio>
+```
+
+Tras clonar el repositorio deberá seguir los pasos de instalación dentro de la documentación oficial de [uvlhub](https://docs.uvlhub.io/installation/manual_installation).
+
+
+## Instala las dependencias necesarias
+pip install -r requirements.txt
+
+## 5.2 Instalación con Docker
+```bash
+<a name="instalación-con-docker"></a>
+```
+
+
+### Clona el repositorio
+git clone <url-del-repositorio>
+cd <directorio-del-repositorio>
+
+### Levanta los contenedores necesarios
+docker-compose up
+
+### Accede al entorno configurado desde http://localhost
+5.3 Instalación con Vagrant
+<a name="instalación-con-vagrant"></a>
+
+bash
+Copy code
+### Instala Vagrant y VirtualBox
+sudo apt update
+sudo apt install vagrant virtualbox
+
+### Clona el repositorio
+git clone <url-del-repositorio>
+cd <directorio-del-repositorio>/vagrant
+
+# Levanta la máquina virtual con Vagrant
+vagrant up
+
+Accede al entorno desde http://localhost
+
+
+## 6. Ejercicio de propuesta de cambio
+<a name="ejercicio-de-propuesta-de-cambio"></a>
+
+## 6.1 Planificación
+<a name="planificación"></a>
+
+
+#### Crear una rama para implementar el cambio
+git checkout -b feature/notificaciones
+## 6.2 Desarrollo
+<a name="desarrollo"></a>
+
+
+### Actualiza el modelo de datos
+### Añade una tabla 'notifications' con los campos: usuario, mensaje y timestamp
+
+### Modifica el controlador
+### Implementa la lógica para crear y enviar notificaciones
+
+### Actualiza las vistas
+### Incluye una sección para visualizar notificaciones de los usuarios
+## 6.3 Pruebas
+<a name="pruebas"></a>
+
+
+### Ejecuta pruebas funcionales
+rosemary selenium
+
+### Ejecuta pruebas de carga
+rosemary locust
+
+### Ejecuta pruebas unitarias
+rosemary test
+## 6.4 Pull Request
+<a name="pull-request"></a>
+
+
+#### Crea un Pull Request para revisión de código
+git add .
+git commit -m "Implementación de notificaciones para usuarios"
+git push origin feature/notificaciones
+## 6.5 Despliegue
+<a name="despliegue"></a>
+
+
+
+### Fusionar y desplegar los cambios
+git checkout main
+git merge feature/notificaciones
+
+ Desplegar en el servidor de producción (según la configuración del proyecto)
+##6.6 Mantenimiento
+<a name="mantenimiento"></a>
+
+
+ Monitorear el sistema para garantizar que las notificaciones funcionan correctamente
+ Actualizar la documentación en caso de futuros cambios
+# 7. Conclusiones y trabajo futuro
+<a name="conclusiones-y-trabajo-futuro"></a>
+
+## 7.1 Conclusiones
+<a name="conclusiones"></a>
+
+
+ El uso de herramientas como Docker y workflows automatizados mejoró la eficiencia del desarrollo.
+ La planificación adecuada permitió una implementación rápida y sin errores mayores.
+## 7.2 Trabajo futuro
+<a name="trabajo-futuro"></a>
+
+Mejorar el diseño de la sección de notificaciones.
+Implementar más tipos de notificaciones basadas en eventos adicionales.
+Optimizar el rendimiento para manejar un gran número de usuarios concurrentes.
+
+
+
+
+
+
+
