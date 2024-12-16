@@ -22,3 +22,4 @@
 # Enlaces de interés:
 - **Repositorio de código:** https://github.com/espeto-hub/uvlhub
 - **Sistema desplegado:** https://uvlhub.tail729c.ts.net/
+- **Repositorio original:** https://github.com/EGCETSII/uvlhub
