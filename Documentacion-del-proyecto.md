@@ -31,15 +31,37 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
     2. [Trabajo futuro](#trabjo-futuro)
 
 
-## 1. Indicadores del proyecto
+# 1. Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | 
 |----------          |-------|---------|-----|------|--------|-----------|
-| Castillejo Vela, Manuel   | Cell 2   | 91   | Cell 3   | Cell 3   | Cell 3   | Cell 3   |
+| Castillejo Vela, Manuel   | Cell 2   | 37  | +1914<br>-1590   | Cell 3   | Cell 3   | Cell 3   |
 | Domínguez Moreno, Jose Gonzalo   | Cell 5   | 10  | +690<br>-568   | Cell 6   | Cell 6   | Cell 6   |
-| Gálvez López, Juan Pedro    | Cell 8   | 328  | +22830<br>-3363   | Cell 9   | Cell 9   | Cell 9   |
-| Pérez Lázaro, Francisco    | Cell 8   | 58   | +2272<br>-1395   | Cell 9   | Cell 9   | Cell 9   |
+| Gálvez López, Juan Pedro    | Cell 8   | 328  | +22830<br>-3363   | Cell 9   | Cell 9   | **Bot integration:** añadir un bot que notifique cuando se descargan los datasets, via mail, Discord, etc.|
+| Pérez Lázaro, Francisco    | 45  | 58   | +2272<br>-1395   | 6  | 15 |  **Download all datasets:** descargar todos los dataset en formato zip<br>**Advanced filtering:** Filtrar los datasets por varios criteiros: tags, peso, cantidad de datasets, etc.|
 | Rodriguez Millán, Maria C.   | Cell 8   | 29   | +897<br>-483   | Cell 9   | Cell 9   | Cell 9   |
-| **TOTAL**  | Cell 8   | 29   | +897<br>-483   | Cell 9   | Cell 9   | Cell 9   |
+| **TOTAL**  | Cell 8   | 29   | +897<br>-483   | Cell 9   | **Fakenodo:** copia de Zonodo<br>**Advanced filtering:** Filtrar los datasets por varios criteiros: tags, peso, cantidad de datasets, etc.  | Cell 9   |
+
+> Hay muchos commits debido a que hubo problemas con ejecutar selenium en local para los integrantes del grupo, ejecutabamos los test de selenium en los Actions de GitHub.
+
+Fuentes para obtener las métricas del proyecto:
+- **Horas dedicadas:**
+    - Ya que GitHub no computa directamente las horas realizadas por cada equipo, cada persona tiene una estimación de las horas dedicadas al proyecto.
+
+- **Commits:** 
+    - Antes de comenzar el proyecto se eliminaron todos los commits, para obtener un historial fiable de commits realizados por los miembros del grupo.
+        - [Historial de commits](https://github.com/espeto-hub/uvlhub/graphs/contributors)
+    
+- **Líneas de Código(LoC):** 
+    - Para el recuento de líneas de código por desarrollador usamos _Insights_ de GitHub.
+        - [Líneas de código](https://github.com/espeto-hub/uvlhub/graphs/contributors)
+
+- **Test:**
+    - Los integrantes del equipo han llevado a cabo las pruebas correspondientes a sus Work Items. Estas pruebas pueden identificarse mediante el uso del prefijo "test:" en los mensajes de los commits. También pueden encontrarse en el [GitHub Actions](https://github.com/espeto-hub/uvlhub/actions) todos los tests automatizados.
+
+- **Issues:**
+    - Gracias a los tableros Projects de GitHub, es posible visualizar todas las _Issues_ de una manera más clara y organizada: [Issues](https://github.com/orgs/espeto-hub/projects/3)
+
+- **Work Items:** Los miembros del equipo han organizado las tareas durante las reuniones realizadas, con el objetivo de dividir el trabajo de manera equitativa y óptima. Las Issues se asocian a los Work Items y pueden visualizarse en:[Issues](https://github.com/orgs/espeto-hub/projects/3)
 
 
 
