@@ -1,5 +1,7 @@
 
 # ESPETO-HUB
+![espeto-png](https://github.com/user-attachments/assets/355feb9f-2026-45d6-b283-4217e0d93705)
+
 - **Fecha de Inicio**: 05/11/2024
 - **Curso escolar**: 2024/2025  
 - **Asignatura**:  Evolución y Gestión de la Configuración
