@@ -18,5 +18,5 @@
 ---
 
 # Enlaces de interés:
-- **Repositorio de código:** https://github.com/davidgonmar/uvlhub-egc
+- **Repositorio de código:** https://github.com/espeto-hub/uvlhub
 - **Sistema desplegado:** https://uvlhub.tail729c.ts.net/
