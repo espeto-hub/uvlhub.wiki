@@ -38,8 +38,8 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
 | Domínguez Moreno, Jose Gonzalo   | Cell 5   | 10  | +690<br>-568   | Cell 6   | Cell 6   | Cell 6   |
 | Gálvez López, Juan Pedro    | Cell 8   | 328  | +22830<br>-3363   | Cell 9   | Cell 9   | **Bot integration:** añadir un bot que notifique cuando se descargan los datasets, via mail, Discord, etc.|
 | Pérez Lázaro, Francisco    | 45  | 58   | +2272<br>-1395   | 6  | 15 |  **Download all datasets:** descargar todos los dataset en formato zip<br>**Advanced filtering:** Filtrar los datasets por varios criteiros: tags, peso, cantidad de datasets, etc.|
-| Rodriguez Millán, Maria C.   | Cell 8   | 29   | +897<br>-483   | Cell 9   | Cell 9   | Cell 9   |
-| **TOTAL**  | Cell 8   | 29   | +897<br>-483   | Cell 9   | **Fakenodo:** copia de Zonodo<br>**Advanced filtering:** Filtrar los datasets por varios criteiros: tags, peso, cantidad de datasets, etc.  | Cell 9   |
+| Rodriguez Millán, Maria C.   | Cell 8   | 29   | +897<br>-483   | Cell 9   | Cell 9   | **Fakenodo:** copia de Zonodo<br>**Advanced filtering:** Filtrar los datasets por varios criteiros: tags, peso, cantidad de datasets, etc.   |
+| **TOTAL**  |    |    |    |    |   |    |
 
 > Hay muchos commits debido a que hubo problemas con ejecutar selenium en local para los integrantes del grupo, ejecutabamos los test de selenium en los Actions de GitHub.
 
