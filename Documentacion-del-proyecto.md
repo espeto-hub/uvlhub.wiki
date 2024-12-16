@@ -87,6 +87,8 @@ El grupo espeto-hub ha desarrollado las siguientes funcionalidades:
 ## 3.1 Vistazo técnico
 UVLHub es una plataforma web diseñada para gestionar modelos en formato UVL (Universal Variability Language). La aplicación, construida con el framework Flask, permite a los usuarios acceder desde un navegador y ofrece una serie de funcionalidades clave, integrando distintos servicios para facilitar el almacenamiento, análisis y distribución de los modelos de características.
 
+![uvlhub1](https://github.com/user-attachments/assets/b1e609c5-6963-447a-a814-723f49cdff52)
+
 
 - **Aplicación web**
 
