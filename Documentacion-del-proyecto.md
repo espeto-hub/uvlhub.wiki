@@ -61,7 +61,7 @@ Fuentes para obtener las métricas del proyecto:
 - **Issues:**
     - Gracias a los tableros Projects de GitHub, es posible visualizar todas las _Issues_ de una manera más clara y organizada: [Issues](https://github.com/orgs/espeto-hub/projects/3)
 
-- **Work Items:** Los miembros del equipo han organizado las tareas durante las reuniones realizadas, con el objetivo de dividir el trabajo de manera equitativa y óptima. Las Issues se asocian a los Work Items y pueden visualizarse en:[Issues](https://github.com/orgs/espeto-hub/projects/3)
+- **Work Items:** Los miembros del equipo han organizado las tareas durante las reuniones realizadas, con el objetivo de dividir el trabajo de manera equitativa y óptima. Las Issues se asocian a los Work Items y pueden visualizarse en: [Issues](https://github.com/orgs/espeto-hub/projects/3)
 
 
 
