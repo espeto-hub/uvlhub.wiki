@@ -113,8 +113,14 @@ UVLHub permite a los usuarios realizar análisis automáticos de sus modelos UVL
 UVLHub proporciona una API REST de acceso gratuito para los usuarios registrados como desarrolladores. Esta API facilita la integración de modelos validados de la plataforma en otros dominios externos.
 
 ## 3.2 Módulos
+![modulos](https://github.com/user-attachments/assets/c8cf02bf-b458-4627-91b8-d7642530510a)
+
 ## 3.3 Estructura del proyecto
+![estructura](https://github.com/user-attachments/assets/c424cdf6-1a69-403a-aa55-471de19d16f9)
+
 ## 3.4 Peticiones
+![uvlhubPet](https://github.com/user-attachments/assets/05a2e1fd-9dca-4eed-a69f-06e22e9692fa)
+
 ## 3.5 Añadidos al proyecto origen
 
 # 4. Visión global del desarrollo
