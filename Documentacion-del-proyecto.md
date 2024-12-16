@@ -65,7 +65,23 @@ Fuentes para obtener las métricas del proyecto:
 
 
 
+# 2. Resumen Ejecutivo
+Este proyecto, desarrollado como parte del curso universitario EGC por el equipo espeto-Hub, busca mejorar el proyecto UVLHub mediante la implementación de nuevas funcionalidades y la adopción de los principios de integración continua (CI) y despliegue continuo (CD). Se ha puesto un fuerte énfasis en la evolución y la gestión del código para garantizar su calidad y sostenibilidad.
 
+El grupo espeto-hub ha desarrollado las siguientes funcionalidades:
+
+**DIFICULTAD** [ H=HARD, M=MEDIUM, L=LOW ]
+- **(H) Fakenodo:** representación simplificada de Zenodo. Este componente permitirá emular su funcionalidad sin necesidad de depender de un servicio externo real. 
+
+- **(H) Advanced filtering:** Como usuario quiero filtrar por número de features, número de productos, etc.., para obtener conjuntos de datos según mis necesidades.
+
+- **(H) Bot integration(Discord)** Como usuario quiero poder utilizar un bot en Discord para realizar distintas funciones sobre uvlhub sin tener que acceder a la página web.
+
+- **(M) Download All Datasets** Como usuario quiero tener un botón que me permita descargar todos los datasets con todos sus modelos en todos los formatos.
+
+- **(M) Rate datasets/models** Como usuario, quiero poder calificar los conjuntos de datos y/o modelos de características en el repositorio.
+
+- **(L) View user profile** Como usuario, quiero poder hacer click en el perfil de un usuario para ver sus datasets subidos.
 
 
 
