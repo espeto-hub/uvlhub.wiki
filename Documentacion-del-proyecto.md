@@ -153,8 +153,9 @@ Tras clonar el repositorio deberá seguir los pasos de instalación dentro de la
 
 
 ## Instala las dependencias necesarias
+```bash
 pip install -r requirements.txt
-
+```
 ## 5.2 Instalación con Docker
 ```bash
 <a name="instalación-con-docker"></a>
