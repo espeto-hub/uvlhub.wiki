@@ -97,10 +97,10 @@
 
 |  Miemnbros                      |  Tareas asignadas                    |
 |:--------------------------------|:---------------------------|
-| Castillejo Vela, Manuel         | - Rate datasets/models</br>- Fakenodo  |
-| Domínguez Moreno, Jose Gonzalo  | - View User Profile</br>- Fakenodo|
+| Castillejo Vela, Manuel         | - Rate datasets/models</br>- Fakenodo|
+| Domínguez Moreno, Jose Gonzalo  | - View User Profile</br>Advanced filtering|
 | Gálvez López, Juan Pedro        | - Bot integration(Discord)</br>- Continuous integration</br>- Team diary  |
-| Pérez Lázaro, Francisco          | - Download datasets/models in different formats</br>- Project Document |
+| Pérez Lázaro, Francisco          | - Download datasets/models in different formats</br>- Project Document<br>- Advanced filtering |
 | Rodriguez Millán, Maria C.      | - Advanced filtering</br>- Fakenodo |
 
 
