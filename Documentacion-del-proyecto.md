@@ -41,7 +41,7 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
 | Rodriguez Millán, Maria C.   | Cell 8   | 29   | +897<br>-483   | Cell 9   | Cell 9   | **Fakenodo:** copia de Zonodo<br>**Advanced filtering:** Filtrar los datasets por varios criteiros: tags, peso, cantidad de datasets, etc.   |
 | **TOTAL**  |    |    |    |    |   |    |
 
-> Hay muchos commits debido a que hubo problemas con ejecutar selenium en local para los integrantes del grupo, ejecutabamos los test de selenium en los Actions de GitHub.
+> Se generaron numerosos commits debido a los inconvenientes que enfrentaron los integrantes del grupo al ejecutar Selenium de manera local. Como solución, las pruebas de Selenium se realizaron a través de GitHub Actions.
 
 Fuentes para obtener las métricas del proyecto:
 - **Horas dedicadas:**
