@@ -29,3 +29,14 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
 7. [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
     1. [Conclusiones](#conclusiones)
     2. [Trabajo futuro](#trabjo-futuro)
+
+
+## 1. Indicadores del proyecto
+| Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | 
+|----------          |-------|---------|-----|------|--------|-----------|
+| Castillejo Vela, Manuel   | Cell 2   | 91   | Cell 3   | Cell 3   | Cell 3   | Cell 3   |
+| Domínguez Moreno, Jose Gonzalo   | Cell 5   | 10  | +690<br>-568   | Cell 6   | Cell 6   | Cell 6   |
+| Gálvez López, Juan Pedro    | Cell 8   | 328  | +22830<br>-3363   | Cell 9   | Cell 9   | Cell 9   |
+| Pérez Lázaro, Francisco    | Cell 8   | 58   | +2272<br>-1395   | Cell 9   | Cell 9   | Cell 9   |
+| Rodriguez Millán, Maria C.   | Cell 8   | 29   | +897<br>-483   | Cell 9   | Cell 9   | Cell 9   |
+| **TOTAL**  | Cell 8   | 29   | +897<br>-483   | Cell 9   | Cell 9   | Cell 9   |
