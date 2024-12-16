@@ -83,9 +83,45 @@ El grupo espeto-hub ha desarrollado las siguientes funcionalidades:
 
 - **(L) View user profile** Como usuario, quiero poder hacer click en el perfil de un usuario para ver sus datasets subidos.
 
+# 3. Descripción del sistema
+## 3.1 Vistazo técnico
+UVLHub es una plataforma web diseñada para gestionar modelos en formato UVL (Universal Variability Language). La aplicación, construida con el framework Flask, permite a los usuarios acceder desde un navegador y ofrece una serie de funcionalidades clave, integrando distintos servicios para facilitar el almacenamiento, análisis y distribución de los modelos de características.
 
+
+- **Aplicación web**
+
+UVLHub es una aplicación web desarrollada utilizando el framework Flask, cuyo acceso principal se realiza a través de un navegador. Además, esta plataforma combina cuatro servicios distintos: almacenamiento local para guardar modelos UVL e información relacionada, integración con Zenodo para la persistencia de datos, análisis automático de modelos de características (AAFM) mediante la herramienta Flamapy, y un servicio RESTful que permite ampliar sus funcionalidades a través de una API hacia otros dominios.
+
+- **Almacenamiento local**
+
+Los usuarios pueden cargar modelos en formato UVL en la aplicación. Los archivos subidos se almacenan localmente, mientras que los metadatos, como el título, descripción y autores, se registran en una base de datos relacional.
+
+- **Zenodo**
+
+Zenodo es un repositorio de acceso abierto que facilita a investigadores y académicos compartir y conservar datos, publicaciones, software y otros resultados científicos.
+
+Aunque los archivos se almacenan de manera local, también se cargan en el repositorio general de Zenodo como una medida adicional de seguridad. Esto asegura que, incluso si UVLHub estuviera fuera de servicio, los datos puedan recuperarse sin pérdidas directamente desde Zenodo.
+
+- **AAFM con Flamapy**
+
+UVLHub permite a los usuarios realizar análisis automáticos de sus modelos UVL para verificar su estructura. Este análisis, realizado mediante Flamapy, ofrece funcionalidades como comprobar la validez del modelo, contar las características o determinar el número de productos distintos que pueden derivarse del mismo.
+
+- **API Rest**
+
+UVLHub proporciona una API REST de acceso gratuito para los usuarios registrados como desarrolladores. Esta API facilita la integración de modelos validados de la plataforma en otros dominios externos.
+
+## 3.2 Módulos
+## 3.3 Estructura del proyecto
+## 3.4 Peticiones
+## 3.5 Añadidos al proyecto origen
+
+# 4. Visión global del desarrollo
+## 
 
 # 5. Entorno de desarrollo
+## 5.1 Introducción
+## 5.2 Fases del proceso de desarrollo
+## 5.3 Ejercicio de cambio propuesto
 
 
 #### Descripción general del entorno usado
