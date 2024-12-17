@@ -35,10 +35,10 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | 
 |----------          |-------|---------|-----|------|--------|-----------|
 | Castillejo Vela, Manuel   | 45  | 37  | +1914<br>-1590   | 8  | 4 | **Rate datasets/models**<br>**Fakenodo**   |
-| Domínguez Moreno, Jose Gonzalo   | Cell 5   | 10  | +690<br>-568   | 10   | 4 |  **View User Profile**<br>**Advanced filtering**|
+| Domínguez Moreno, Jose Gonzalo   | 30   | 10  | +690<br>-568   | 10   | 4 |  **View User Profile**<br>**Advanced filtering**|
 | Gálvez López, Juan Pedro    | 60   | 328  | +22830<br>-3363   | 50   | 13  | **Bot integration**|
-| Pérez Lázaro, Francisco    | 45  | 58   | +2272<br>-1395   | 6  | 12 |  **Download all datasets**<br>**Advanced filtering**|
-| Rodriguez Millán, Maria C.   | Cell 8   | 29   | +897<br>-483   | Cell 9   | 3   | **Fakenodo**<br>**Advanced filtering:**|
+| Pérez Lázaro, Francisco    | 47  | 58   | +2272<br>-1395   | 6  | 12 |  **Download all datasets**<br>**Advanced filtering**|
+| Rodriguez Millán, Maria C.   | 46   | 29   | +897<br>-483   | Cell 9   | 3   | **Fakenodo**<br>**Advanced filtering:**|
 | **TOTAL**  |    |    |    |    | 33 |  --  |
 
 > Se generaron numerosos commits debido a los inconvenientes que enfrentaron los integrantes del grupo al ejecutar Selenium de manera local. Como solución, las pruebas de Selenium se realizaron a través de GitHub Actions.
