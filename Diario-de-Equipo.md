@@ -8,11 +8,11 @@
 - Rodriguez Millán, Maria C.
 
 ## Resumen de total de reuniones empleadas en el equipo
-- Total de reuniones: 5
+- Total de reuniones: 6
 - Total de reuniones presenciales: 4
-- Total de reuniones virtuales: 1
-- Total de tiempo empleado en reuniones presenciales: 1h 0m
-- Total de tiempo empleado en reuniones virtuales: 1h 0m
+- Total de reuniones virtuales: 2
+- Total de tiempo empleado en reuniones presenciales: 6h 30m
+- Total de tiempo empleado en reuniones virtuales: 3h 15m
 
 ## Actas de reunión
 
@@ -115,3 +115,56 @@
     - `X` es el número de versión mayor, que se incrementa al comenzar una milestone.
     - `Y` es el número de versión menor, que se incrementa al añadir un WI.
     - `Z` es el número de versión de parche, que se incrementa al corregir una incidencia.
+
+### 2024-12-17
+
+#### Asistentes
+
+- Castillejo Vela, Manuel
+- Domínguez Moreno, Jose Gonzalo
+- Gálvez López, Juan Pedro
+- Pérez Lázaro, Francisco
+- Rodriguez Millán, Maria C.
+
+#### Acuerdos tomados
+
+- Terminar las issues restantes > todos
+- Estructura de la presentación:
+    1. Crear issue (Gonzo)
+
+      - Enseñar error
+      - Crear issue
+
+    2. Limpiar la issue (Manu)
+
+      - Poner asignee
+      - Labels
+      - Proyecto
+      - Milestone
+
+    3. Desarrollo (Juan Pedro)
+
+      - Mover a in progress
+      - Hacer la rama
+      - Meterme en local
+      - Hacer el cambio
+      - Commit
+      - Hacer PR
+
+    4. Limpiar PR (Paco)
+
+      - Añadir asignee
+      - Añadir reviewer
+      - Añadir labels: incidencia, media
+      - Añadir milestone
+      - Comentario de 'Closes #nn'
+
+    5. Aprobar la PR (María)
+
+      - Clonar la rama
+      - Ver que funciona en local
+      - Start a review
+      - Approve
+      - Merge
+      - Enseñar Actions de release, image
+      - Enseñar nueva versión en producción
