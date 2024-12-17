@@ -1,5 +1,3 @@
-# DOCUMENTO DEL PROYECTO
-# espeto-hub
 El siguiente documento tiene como objetivo sintetizar los aspectos clave del proyecto elegido para su desarrollo, en relación con los temas abordados durante las clases. En él, se identifican claramente los miembros del equipo, el curso académico, y el nombre del proyecto, siguiendo la política de nomenclatura establecida.
 
 # Índice
