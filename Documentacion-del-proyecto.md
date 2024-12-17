@@ -128,7 +128,9 @@ UVLHub proporciona una API REST de acceso gratuito para los usuarios registrados
 ## 3.5 Añadidos al proyecto origen
 
 # 4. Visión global del desarrollo
-## 
+## 4.1 Introducción
+## 4.2 Fases del proceso de desarrollo
+## 4.3 Ejercicio de cambio propuesto
 
 # 5. Entorno de desarrollo
 ## 5.1 Introducción
