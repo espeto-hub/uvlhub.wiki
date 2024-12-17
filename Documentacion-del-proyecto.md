@@ -38,7 +38,7 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
 | Gálvez López, Juan Pedro    | 60   | 334  | +22830<br>-3363   | 50   | 13  | **Bot integration**|
 | Pérez Lázaro, Francisco    | 47  | 59   | +2499<br>-1623   | 6  | 12 |  **Download all datasets**<br>**Advanced filtering**|
 | Rodriguez Millán, Maria C.   | 46   | 34   | +957<br>-855   | 14 | 4  | **Fakenodo**<br>**Advanced filtering:**|
-| **TOTAL**  |  228  |  492  |    |    | 33 |  --  |
+| **TOTAL**  |  228  |  492  |  +28890<br>-7999  |  88  | 33 |  --  |
 
 > Se generaron numerosos commits debido a los inconvenientes que enfrentaron los integrantes del grupo al ejecutar Selenium de manera local. Como solución, las pruebas de Selenium se realizaron a través de GitHub Actions.
 
@@ -181,10 +181,39 @@ Aparte de los _Work Items_ realizados también se ha añadido lo siguiente:
 # 4. Visión global del desarrollo
 En el ámbito del desarrollo de software, es crucial seguir un enfoque estructurado y bien establecido que facilite la evolución del producto de manera controlada, asegurando tanto la calidad como la satisfacción del cliente. Este enfoque cubre todas las etapas, desde la planificación inicial hasta la implementación de cambios en producción, incluyendo el desarrollo, las pruebas y la gestión de la configuración. Durante todo el ciclo de vida del proyecto, se emplean distintas herramientas que apoyan la gestión del código, integración continua(CI) y despliegue continuo(CD)
 
-## 4.1 Introducción
+## 4.1 Fases del proceso de desarrollo
+### Planificación
+La planificación juega un papel fundamental en este proceso, ya que define el alcance y los requisitos de cada Work Item (WI). Los WI se dividen en tareas concretas y se organizan según la prioridad establecida en el acta fundacional del proyecto. Cada tarea se asigna a un miembro del equipo y se registra como un issue en GitHub.
+ - **Herramientas:** GitHub Project
 
-## 4.2 Fases del proceso de desarrollo
-## 4.3 Ejercicio de cambio propuesto
+### Desarrollo:
+Cada miembro se ocupa de su Issue. Se crean las issues correspondientes y sus respectivas ramas de desarrollo, según lo estipulado en el acta fundacional. El progreso de cada tarea se actualiza mediante GitHub Projects Ej:(uso de closses #nºissue). Se promueve el uso de Conventional Commits y atómicos, así como la creación de pull requests (PR) para integrar los cambios a main después de ser aprobados todas las GitHub Actions, cumpliendo con las directrices establecidas en el acta fundacional. 
+ - **Herramientas: ** GitHub Project, GitHub Actions.
+
+### Testing:
+Cada miembro del equipo será responsable de implementar las pruebas necesarias para validar el código o la funcionalidad que se le ha asignado, asegurando que se cumplan los requisitos y estándares del proyecto. Estas pruebas abarcarán distintos tipos, como las pruebas unitarias, que verifican el correcto funcionamiento de las unidades individuales de código; las pruebas de Selenium, orientadas a validar el comportamiento de la interfaz de usuario en diferentes navegadores; y las pruebas de rendimiento con Locust, para evaluar la capacidad de la aplicación frente a cargas de tráfico. Una vez que los tests estén escritos, se automatizarán mediante las GitHub Actions previamente configuradas, garantizando que las pruebas se ejecuten de forma continua y en cada actualización del código. Este proceso asegura que cualquier cambio realizado en el código pase por un ciclo de validación riguroso, lo que minimiza errores y asegura que todo esté en perfecto estado antes de integrar las modificaciones en la rama principal (main).
+ - **Herramientas:** Selenium (testing de interfaz), Locust (testing de carga).
+
+### Despliegue:
+ El despliegue se realiza automáticamente utilizando
+ - **Herramientas:**
+
+
+## 4.2 Ejercicio de cambio propuesto
+**Ejercicio propuesto:** Quitar el texto _Opciones_ de la barra de navegación superior, ya que no está haciendo su función y no la necesitamos.
+
+### Estructura del cambio:
+- **Crear issue:** En GitHub Projects, se crea una issue utilizando la plantilla correspondiente según el tipo de tarea. En nuestro repositorio, disponemos de tres plantillas: una para Work Items (WI), otra para Incidencias y una última para blank issues (issues en blanco). Es fundamental que al crear la issue, se explique de la manera más detallada posible la tarea que se va a realizar, incluyendo los objetivos, pasos a seguir y cualquier contexto relevante para su correcta ejecución. Esto facilita la comprensión y el seguimiento de la tarea por parte de los miembros del equipo.
+
+- **Configurar la issue: ** Se debe asignar la issue a un miembro del equipo de desarrollo, asegurándose de que la persona responsable de la tarea esté claramente indicada. Además, es necesario agregar los labels correspondientes, conforme a lo establecido en el Acta de Constitución, para categorizar y priorizar la tarea adecuadamente. También se debe vincular la issue a un proyecto dentro de GitHub Projects para un mejor seguimiento del progreso. Finalmente, se debe seleccionar el Milestone que esté asociado a la tarea, para establecer su relación con el ciclo de desarrollo y las fechas de entrega.
+
+- **Desarrollo:** Mover la tarea a _In Progress_ dentro del tablero Projects, Crear la rama desde la Issue, moverse al entorno local, realizar el desarrollo del cambio, Realizar el pre-commit/commit correspondiente y crear la Pull Request.
+
+- **Actualizar la _Pull Request_:** Añadir en la PR Asignee, Reviewer, labels, milestone y comentario _Closses #nºIssue_ para cerrar automáticamente la tarea.
+
+- **Aprobar _Pull Request_:** Clonar la rama en local, ver que todo funciona correctamente, Empezar la review de los ficheros viendo todos cambios, (Aprobar/rechazar/Comentar) En caso de aprobar los cambios se realiza el merge. Se comprueba que la Release incrementa según lo esperado y comprobar la versión de _Producción_
+
+
 
 
 # 5. Entorno de desarrollo
