@@ -6,40 +6,39 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
 1. [Indicadores del proyecto](#1-indicadores-del-proyecto)
 2. [Resumen ejecutivo](#2-resumen-ejecutivo)
 3. [Descripción del sistema](#3-descripción-del-sistema)
-    1. [Vistazo técnico](#vistazo-tecnico)
-    2. [Módulos](#modulos)
-    3. [Estructura del proyecto](#estructura-del-proyecto)
-    4. [Peticiones](#peticiones)
-    5. [Añadidos al proyecto origen](#añadidos-al-proyecto-origen)
+    3.1. [Vistazo técnico](#vistazo-tecnico)
+    3.2. [Módulos](#modulos)
+    3.3. [Estructura del proyecto](#estructura-del-proyecto)
+    3.4. [Peticiones](#peticiones)
+    3.5. [Añadidos al proyecto origen](#añadidos-al-proyecto-origen)
 4. [Visión global del desarrollo](#visión-global-del-desarrollo)
-    1. [Introducción](#introduccion)
-    2. [Fases del proceso de desarrollo](#fases-del-proceso-de-desarrollo)
-    3. [Ejercicio de cambio propuesto](#ejercicio-de-cambio-propuesto)
+    4.1. [Fases del proceso de desarrollo](#fases-del-proceso-de-desarrollo)
+    4.2. [Ejercicio de cambio propuesto](#ejercicio-de-cambio-propuesto)
 5. [Entorno de desarrollo](#entorno-de-desarrollo)
-    1. [Instalación local](#instalación-local)
-    2. [Instalación con Docker](#instalación-con-docker)
-    3. [Instalación con Vagrant](#instalación-con-vagrant)
+    5.1. [Instalación local](#instalación-local)
+    5.2. [Instalación con Docker](#instalación-con-docker)
+    5.3. [Instalación con Vagrant](#instalación-con-vagrant)
 6. [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
-    1. [Planificación](#planificación)
-    2. [Desarrollo](#desarrollo)
-    3. [Pruebas](#pruebas)
-    4. [Pull Request](#pull-request)
-    5. [Despliegue](#despliegue)
-    6. [Mantenimiento](#mantenimiento)
+    6.1. [Planificación](#planificación)
+    6.2. [Desarrollo](#desarrollo)
+    6.3. [Pruebas](#pruebas)
+    6.4. [Pull Request](#pull-request)
+    6.5. [Despliegue](#despliegue)
+    6.6. [Mantenimiento](#mantenimiento)
 7. [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
-    1. [Conclusiones](#conclusiones)
-    2. [Trabajo futuro](#trabjo-futuro)
+    7.1. [Conclusiones](#conclusiones)
+    7.2. [Trabajo futuro](#trabjo-futuro)
 
 
 # 1. Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | 
 |----------          |-------|---------|-----|------|--------|-----------|
 | Castillejo Vela, Manuel   | 45  | 37  | +1914<br>-1590   | 8  | 4 | **Rate datasets/models**<br>**Fakenodo**   |
-| Domínguez Moreno, Jose Gonzalo   | 30   | 10  | +690<br>-568   | 10   | 4 |  **View User Profile**<br>**Advanced filtering**|
-| Gálvez López, Juan Pedro    | 60   | 328  | +22830<br>-3363   | 50   | 13  | **Bot integration**|
-| Pérez Lázaro, Francisco    | 47  | 58   | +2272<br>-1395   | 6  | 12 |  **Download all datasets**<br>**Advanced filtering**|
-| Rodriguez Millán, Maria C.   | 46   | 29   | +897<br>-483   | Cell 9   | 3   | **Fakenodo**<br>**Advanced filtering:**|
-| **TOTAL**  |    |    |    |    | 33 |  --  |
+| Domínguez Moreno, Jose Gonzalo   | 30   | 28  | +690<br>-568   | 10   | 4 |  **View User Profile**<br>**Advanced filtering**|
+| Gálvez López, Juan Pedro    | 60   | 334  | +22830<br>-3363   | 50   | 13  | **Bot integration**|
+| Pérez Lázaro, Francisco    | 47  | 59   | +2499<br>-1623   | 6  | 12 |  **Download all datasets**<br>**Advanced filtering**|
+| Rodriguez Millán, Maria C.   | 46   | 34   | +957<br>-855   | 14 | 4  | **Fakenodo**<br>**Advanced filtering:**|
+| **TOTAL**  |  228  |  492  |    |    | 33 |  --  |
 
 > Se generaron numerosos commits debido a los inconvenientes que enfrentaron los integrantes del grupo al ejecutar Selenium de manera local. Como solución, las pruebas de Selenium se realizaron a través de GitHub Actions.
 
@@ -164,11 +163,29 @@ Finalmente, este componente incluye configuraciones relacionadas con herramienta
 > Imagen obtenida de la pagina oficial de [UVLHUB docs](https://docs.uvlhub.io/)
 
 ## 3.5 Añadidos al proyecto origen
+Aparte de los _Work Items_ realizados también se ha añadido lo siguiente:
+
+- Se ha desarrollado un módulo completamente nuevo llamado fakenodo, cuya implementación sigue un enfoque muy similar al del módulo zenodo. Además, todas las referencias y llamadas al módulo zenodo desde el módulo datasets han sido sustituidas por equivalentes que apuntan al nuevo módulo fakenodo.
+
+- Workflows: 
+     - **Codacy:** Este flujo de trabajo de GitHub Actions, denominado "Codacy Coverage", se ejecuta cuando se realiza un push al repositorio. Configura un entorno de pruebas en Ubuntu con MySQL como servicio, y realiza varias acciones, como verificar dependencias desactualizadas, configurar Python 3.12, instalar las dependencias del proyecto y realizar una auditoría de seguridad con pip-audit. Luego, ejecuta pruebas con pytest, genera un informe de cobertura de código y lo envía a Codacy para su análisis, utilizando un token de proyecto almacenado en los secretos del repositorio.
+     - **Conventional commits:** Este flujo de trabajo de GitHub Actions, llamado "Commits Syntax Checker", se ejecuta en eventos relacionados con los pull requests hacia la rama main (como apertura, reabierto, editado, solicitud de revisión o sincronización) y en pushes a dicha rama. Su propósito es verificar que los mensajes de los commits sigan el formato de Conventional Commits. Utiliza un entorno Ubuntu y consta de dos pasos: primero, realiza el checkout del código y luego ejecuta la acción webiny/action-conventional-commits para validar la sintaxis de los mensajes de los commits.
+     - **Create and publish a Docker image:** Este flujo de trabajo de GitHub Actions, denominado "Create and publish a Docker image", se ejecuta de forma manual a través de workflow_dispatch o automáticamente cuando el flujo de trabajo "Create release on merge PR" se completa. Su objetivo es construir y publicar una imagen Docker en el GitHub Container Registry. Primero, realiza el checkout del repositorio y obtiene la última etiqueta de versión. Luego, inicia sesión en el registro de contenedores de GitHub, construye la imagen Docker con el tag correspondiente y la sube al registro. Finalmente, también etiqueta la imagen como latest y la publica en el mismo registro.
+     - **Lint:** Este flujo de trabajo de GitHub Actions, llamado "Python Lint", se ejecuta tanto en eventos de pull request como manualmente a través de workflow_dispatch. Su propósito es realizar un análisis estático del código Python utilizando flake8. Primero, configura un entorno de Python con la versión especificada (3.x), luego instala las dependencias necesarias, como flake8, y finalmente ejecuta el linter sobre los directorios app, core y rosemary para verificar el cumplimiento de las reglas de estilo y calidad del código.
+     - **PR Check:** Este flujo de trabajo de GitHub Actions, llamado "Check PR attributes", se ejecuta cuando un pull request hacia la rama main es abierto, editado, sincronizado, etiquetado, asignado o tiene cambios en los hitos. Su objetivo es verificar que el pull request cumpla con ciertos requisitos: debe tener una etiqueta válida (WI o incidencia), debe estar asignado a alguien y debe tener un hito asignado. Si alguna de estas condiciones no se cumple o si hay etiquetas incorrectas, se marca el error y se envía un comentario al pull request con el estado de cada validación. Si se encuentran problemas, el flujo termina con un error.
+     - **Create release on merge PR:** Este flujo de trabajo de GitHub Actions, denominado "Create release on merge PR", se ejecuta cuando un pull request hacia la rama main se cierra, pero solo si el pull request ha sido fusionado. Su objetivo es crear una nueva versión de lanzamiento (release) automáticamente al fusionar el pull request. Utiliza la etiqueta del pull request para determinar el tipo de incremento de versión: si la etiqueta incluye WI, se considera un incremento de versión menor, y si no, se usa un incremento de versión de tipo "patch". El flujo utiliza un token de GitHub para crear el release con la acción release-on-merge-action.
+     - **Run Selenium tests:** Este flujo de trabajo de GitHub Actions, llamado "Run Selenium tests", se ejecuta en eventos de push y pull request y tiene como objetivo configurar un entorno de pruebas para ejecutar pruebas de Selenium en un sistema Ubuntu. Configura un contenedor de MySQL, establece las variables de entorno necesarias, realiza el checkout del código, instala las dependencias y configura el Chromedriver para las pruebas. Luego, ejecuta migraciones de base de datos, siembra datos de prueba y arranca el servidor Flask en segundo plano. Finalmente, corre las pruebas de Selenium para validar el funcionamiento de la aplicación.
+     - **Run tests:** Este flujo de trabajo de GitHub Actions, denominado "Run tests", se ejecuta en eventos de push o pull request a las ramas main y develop, y tiene como objetivo ejecutar pruebas automatizadas usando pytest. Configura un entorno de pruebas en Ubuntu, levantando un contenedor MySQL con los parámetros necesarios para la base de datos. Luego, realiza el checkout del código, configura Python 3.12 e instala las dependencias del proyecto. Después, ejecuta las pruebas de pytest sobre el código, ignorando aquellas que estén relacionadas con selenium, utilizando un entorno de base de datos MySQL configurado específicamente para las pruebas.
+     - **Dependabot:** Este archivo de configuración de Dependabot está configurado para realizar actualizaciones automáticas de versiones de dependencias en un proyecto de Python que utiliza pip. En la sección updates, se indica que el ecosistema de paquetes es pip y que los manifiestos de paquetes (como requirements.txt) se encuentran en el directorio raíz (/). Además, se establece que las actualizaciones se verificarán a diario (interval: "daily"), lo que garantiza que las dependencias se mantengan actualizadas de manera regular.
 
 # 4. Visión global del desarrollo
+En el ámbito del desarrollo de software, es crucial seguir un enfoque estructurado y bien establecido que facilite la evolución del producto de manera controlada, asegurando tanto la calidad como la satisfacción del cliente. Este enfoque cubre todas las etapas, desde la planificación inicial hasta la implementación de cambios en producción, incluyendo el desarrollo, las pruebas y la gestión de la configuración. Durante todo el ciclo de vida del proyecto, se emplean distintas herramientas que apoyan la gestión del código, integración continua(CI) y despliegue continuo(CD)
+
 ## 4.1 Introducción
+
 ## 4.2 Fases del proceso de desarrollo
 ## 4.3 Ejercicio de cambio propuesto
+
 
 # 5. Entorno de desarrollo
 <a name="entorno-de-desarrollo"></a>
