@@ -212,7 +212,7 @@ git checkout main
 ```
 
  Desplegar en el servidor de producción (según la configuración del proyecto)
-##6.6 Mantenimiento
+## 6.6 Mantenimiento
 <a name="mantenimiento"></a>
 
 
