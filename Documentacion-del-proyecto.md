@@ -120,6 +120,45 @@ UVLHub proporciona una API REST de acceso gratuito para los usuarios registrados
 ## 3.3 Estructura del proyecto
 ![estructura](https://github.com/user-attachments/assets/b8392ac0-f5b3-4354-b24e-3fd1f9c780c1)
 
+La organización del código fuente de este proyecto se puede dividir lógicamente en los siguientes componentes:
+
+### Configuración del repositorio
+Este apartado incluye archivos y carpetas esenciales para la configuración y documentación del proyecto:
+
+- **.github:** dentro de esta carpeta se encuentra workflows, que alberga los archivos YAML con la configuración de GitHub Actions. Estos definen flujos de trabajo automatizados que se ejecutan en respuesta a eventos como pushes o pull requests.
+- **.gitignore:** lista los archivos y directorios que Git debe excluir de su sistema de control de versiones.
+- **README.md:** proporciona un resumen introductorio sobre la aplicación, útil para desarrolladores o usuarios que consulten el repositorio.
+- **.pre-commit-config.yaml** proporciona la funcionalidad de formatear el código con el uso de hook Black antes de hacer commit para estandarizar el formato de los archivos.
+
+### Archivos de aplicación
+En este componente se encuentran los elementos que conforman el núcleo funcional del proyecto:
+
+- **requirements.txt:** lista las dependencias necesarias para el proyecto en Python, que se instalan mediante pip.
+- **scripts:** incluye varios scripts para automatizar tareas como la instalación de dependencias o el despliegue.
+- **app:** contiene el código principal de la aplicación, incluyendo módulos que implementan las funcionalidades principales.
+- **core:** alberga componentes esenciales utilizados a lo largo de la aplicación, como herramientas de utilidad y configuraciones globales.
+- **migrations:** incluye los archivos necesarios para manejar las migraciones del esquema de la base de datos.
+
+### Entorno de trabajo
+Este componente reúne los elementos necesarios para configurar y gestionar el entorno del proyecto:
+
+- **docker:** contiene archivos y configuraciones para ejecutar la aplicación en contenedores Docker, incluyendo scripts para la gestión de certificados SSL y configuraciones de NGINX.
+- **vagrant:** contiene el archivo Vagrantfile y playbooks en YAML para que Ansible automatice la configuración del entorno en Vagrant.
+- **.env.*:** agrupa variables de entorno requeridas para la aplicación, además de ejemplos específicos para diferentes entornos de despliegue.
+
+### Rosemary CLI
+
+Este apartado corresponde al desarrollo de un paquete CLI (interfaz de línea de comandos) que busca optimizar la gestión de proyectos:
+
+- **rosemary:** contiene el código de desarrollo para el paquete Rosemary CLI, diseñado para facilitar la administración de proyectos y tareas.
+- **setup.py:** define propiedades como el nombre, versión y dependencias del paquete Rosemary CLI, utilizando el estándar de distribución de paquetes de Python.
+
+### Archivos de configuración
+Finalmente, este componente incluye configuraciones relacionadas con herramientas de análisis estático:
+
+- **.flake8:** archivo que define los parámetros para Flake8, una herramienta que verifica el cumplimiento de estándares de calidad en el código Python.
+- **project.toml:** archivo para ignorar algunas incompatibilidades entre black y flake8
+
 ## 3.4 Peticiones
 ![uvlhubPet](https://github.com/user-attachments/assets/05a2e1fd-9dca-4eed-a69f-06e22e9692fa)
 > Imagen obtenida de la pagina oficial de [UVLHUB docs](https://docs.uvlhub.io/)
