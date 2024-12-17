@@ -34,7 +34,7 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
 # 1. Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | 
 |----------          |-------|---------|-----|------|--------|-----------|
-| Castillejo Vela, Manuel   | Cell 2   | 37  | +1914<br>-1590   | Cell 3   | 4 | **Rate datasets/models**<br>**Fakenodo**   |
+| Castillejo Vela, Manuel   | 45  | 37  | +1914<br>-1590   | 8  | 4 | **Rate datasets/models**<br>**Fakenodo**   |
 | Domínguez Moreno, Jose Gonzalo   | Cell 5   | 10  | +690<br>-568   | 10   | 4 |  **View User Profile**<br>**Advanced filtering**|
 | Gálvez López, Juan Pedro    | 60   | 328  | +22830<br>-3363   | 50   | 13  | **Bot integration**|
 | Pérez Lázaro, Francisco    | 45  | 58   | +2272<br>-1395   | 6  | 12 |  **Download all datasets**<br>**Advanced filtering**|
@@ -133,66 +133,45 @@ UVLHub proporciona una API REST de acceso gratuito para los usuarios registrados
 ## 4.3 Ejercicio de cambio propuesto
 
 # 5. Entorno de desarrollo
-## 5.1 Introducción
-## 5.2 Fases del proceso de desarrollo
-## 5.3 Ejercicio de cambio propuesto
-
+<a name="entorno-de-desarrollo"></a>
 
 #### Descripción general del entorno usado
 - **Flask:** un microframework escrito en Python que permite desarrollar aplicaciones web de manera rápida y eficiente. Altamente extensible y adecuado tanto para aplicaciones sencillas como para proyectos de gran escala. 
 
 - **Docker:** plataforma de virtualización ligera que permite empaquetar aplicaciones y sus dependencias en contenedores portátiles. Esto asegura que la aplicación se ejecute de manera consistente, sin importar el entorno de despliegue.
     
-
-
 - **Mariadb:** base de datos relacional de código abierto, derivada de MySQL, conocida por su robustez, rendimiento y compatibilidad con múltiples entornos de desarrollo y producción. Es una opción ideal para aplicaciones que requieren alta disponibilidad y escalabilidad.
 
-## 5.1 Instalación local
 
-### Clona el repositorio
+## Clona el repositorio
 ```bash
 git clone <url-del-repositorio>
 cd <directorio-del-repositorio>
 ```
-
-Tras clonar el repositorio deberá seguir los pasos de instalación dentro de la documentación oficial de [uvlhub](https://docs.uvlhub.io/installation/manual_installation).
-
 
 ## Instala las dependencias necesarias
 ```bash
 pip install -r requirements.txt
 ```
+
+## 5.1 Instalación local
+<a name="instalación-local"></a>
+
+Tras clonar el repositorio e instalar las dependencias deberá seguir los pasos de instalación dentro de la documentación oficial de [uvlhub](https://docs.uvlhub.io/installation/manual_installation).
+
+
+
 ## 5.2 Instalación con Docker
-```bash
 <a name="instalación-con-docker"></a>
-```
+
+Tras clonar el repositorio e instalar las dependencias deberá seguir los pasos de instalación dentro de la documentación oficial de [uvlhub](https://docs.uvlhub.io/installation/installation_with_docker).
 
 
-### Clona el repositorio
-git clone <url-del-repositorio>
-cd <directorio-del-repositorio>
-
-### Levanta los contenedores necesarios
-docker-compose up
-
-### Accede al entorno configurado desde http://localhost
-5.3 Instalación con Vagrant
+## 5.3 Instalación con Vagrant
 <a name="instalación-con-vagrant"></a>
 
-bash
-Copy code
-### Instala Vagrant y VirtualBox
-sudo apt update
-sudo apt install vagrant virtualbox
+Tras clonar el repositorio e instalar las dependencias deberá seguir los pasos de instalación dentro de la documentación oficial de [uvlhub](https://docs.uvlhub.io/installation/installation_with_vagrant).
 
-### Clona el repositorio
-git clone <url-del-repositorio>
-cd <directorio-del-repositorio>/vagrant
-
-# Levanta la máquina virtual con Vagrant
-vagrant up
-
-Accede al entorno desde http://localhost
 
 
 ## 6. Ejercicio de propuesta de cambio
@@ -201,49 +180,36 @@ Accede al entorno desde http://localhost
 ## 6.1 Planificación
 <a name="planificación"></a>
 
-
-#### Crear una rama para implementar el cambio
-git checkout -b feature/notificaciones
+#### Reunión de equipo
+El equipo de trabajo se reunió para planificar la ejecución del cambio, en la reunión se especificó el error (se encontró un apartado del navbar que no era necesario), que rol cumpliría
+cada miembro del equipo, y el orden de la ejecución de las tareas.
 ## 6.2 Desarrollo
 <a name="desarrollo"></a>
 
+Un miembro del equipo crearía y definiría la issue relacionada. Una vez dentro de la issue se le asignará a un miembro del equipo que se dedicará a ella. Una vez empiece a trabajar en 
+la issue la moverá en el panel de trabajo al apartado de ejecución y cuando haya efectuado los cambios necesarios y funcione localmente se pasará a la etapa de revisión.
 
-### Actualiza el modelo de datos
-### Añade una tabla 'notifications' con los campos: usuario, mensaje y timestamp
 
-### Modifica el controlador
-### Implementa la lógica para crear y enviar notificaciones
-
-### Actualiza las vistas
-### Incluye una sección para visualizar notificaciones de los usuarios
 ## 6.3 Pruebas
 <a name="pruebas"></a>
-
-
-### Ejecuta pruebas funcionales
-rosemary selenium
-
-### Ejecuta pruebas de carga
-rosemary locust
-
-### Ejecuta pruebas unitarias
-rosemary test
+En este caso al ser algo simple que no tiene distintas posibilidades de ejecución no se efectuaron tests para ello.
 ## 6.4 Pull Request
 <a name="pull-request"></a>
 
 
 #### Crea un Pull Request para revisión de código
-git add .
-git commit -m "Implementación de notificaciones para usuarios"
-git push origin feature/notificaciones
+Se creará una pull request relacionada con la issue definida y se asignará a un reviewer para que compruebe el workflow y que todo está en orden.
 ## 6.5 Despliegue
 <a name="despliegue"></a>
 
+Una vez los cambios efectuados se hayan mergeado con main cada miembro del equipo deberá desplegar la nueva versión en su equipo. Además automaticamente una release con los cambios efectuados se habrá creado.
 
 
-### Fusionar y desplegar los cambios
+### Desplegar los cambios
+```bash
 git checkout main
-git merge feature/notificaciones
+
+```
 
  Desplegar en el servidor de producción (según la configuración del proyecto)
 ##6.6 Mantenimiento
@@ -261,12 +227,13 @@ git merge feature/notificaciones
 
  El uso de herramientas como Docker y workflows automatizados mejoró la eficiencia del desarrollo.
  La planificación adecuada permitió una implementación rápida y sin errores mayores.
+
 ## 7.2 Trabajo futuro
 <a name="trabajo-futuro"></a>
 
-Mejorar el diseño de la sección de notificaciones.
-Implementar más tipos de notificaciones basadas en eventos adicionales.
-Optimizar el rendimiento para manejar un gran número de usuarios concurrentes.
+Mejorar el diseño actual.
+Implementar más tipos de notificaciones relacionadas con el uso de bots.
+Implementar filtros relacionados con las calificaciones.
 
 
 
