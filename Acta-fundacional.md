@@ -138,7 +138,7 @@ Conservamos el código en un solo repositorio remoto.
 
 Para automatizar los flujos de trabajo, utilizamos la siguiente configuración de GitHub Actions:
 
-- **Codacy Coverage:** asegura que el código mantiene un nivel adecuado de calidad y cobertura antes de realizar un merge.
+- **Codacy:** asegura que el código mantiene un nivel adecuado de calidad y cobertura antes de realizar un merge.
 
 - **commits Syntax Checker:** asegura el uso de Conventional Commits. Esto mejora la claridad del historial de cambios y facilita la generación de changelogs.
 
@@ -171,6 +171,9 @@ Usamos GitHub project para gestionar la realización de las tareas.
 
 ### Mensajes de _commits_
 Utilizamos en todo momento _Conventional commits_ sin paréntesis.
+
+### Pre-commit hook
+Usamos black de formateador para el codigo en local y luego aseguramos que los cambios siguen el estandar PEP 8 con flake8
 
 En cuanto a las tareas de documentación se harán directamente en este apartado _Wiki_ para evitar creación de ramas y _pull request_ innecesarias.
 
