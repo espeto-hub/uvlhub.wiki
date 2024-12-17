@@ -118,8 +118,7 @@ UVLHub proporciona una API REST de acceso gratuito para los usuarios registrados
 > Imagen obtenida de la pagina oficial de [UVLHUB docs](https://docs.uvlhub.io/)
 
 ## 3.3 Estructura del proyecto
-![estructura](https://github.com/user-attachments/assets/1e9413de-6e34-4d2f-95c4-dffdfe62dec6)
-
+![estructura](https://github.com/user-attachments/assets/b8392ac0-f5b3-4354-b24e-3fd1f9c780c1)
 
 ## 3.4 Peticiones
 ![uvlhubPet](https://github.com/user-attachments/assets/05a2e1fd-9dca-4eed-a69f-06e22e9692fa)
