@@ -34,12 +34,12 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
 # 1. Indicadores del proyecto
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | 
 |----------          |-------|---------|-----|------|--------|-----------|
-| Castillejo Vela, Manuel   | Cell 2   | 37  | +1914<br>-1590   | Cell 3   | Cell 3   | **Rate datasets/models**<br>**Fakenodo**   |
-| Domínguez Moreno, Jose Gonzalo   | Cell 5   | 10  | +690<br>-568   | Cell 6   | Cell 6   |  **View User Profile**<br>**Advanced filtering**|
-| Gálvez López, Juan Pedro    | 60   | 328  | +22830<br>-3363   | Cell 9   | Cell 9   | **Bot integration**|
-| Pérez Lázaro, Francisco    | 45  | 58   | +2272<br>-1395   | 6  | 15 |  **Download all datasets**<br>**Advanced filtering**|
-| Rodriguez Millán, Maria C.   | Cell 8   | 29   | +897<br>-483   | Cell 9   | Cell 9   | **Fakenodo**<br>**Advanced filtering:**|
-| **TOTAL**  |    |    |    |    |   |    |
+| Castillejo Vela, Manuel   | Cell 2   | 37  | +1914<br>-1590   | Cell 3   | 4 | **Rate datasets/models**<br>**Fakenodo**   |
+| Domínguez Moreno, Jose Gonzalo   | Cell 5   | 10  | +690<br>-568   | Cell 6   | 4 |  **View User Profile**<br>**Advanced filtering**|
+| Gálvez López, Juan Pedro    | 60   | 328  | +22830<br>-3363   | Cell 9   | 13  | **Bot integration**|
+| Pérez Lázaro, Francisco    | 45  | 58   | +2272<br>-1395   | 6  | 12 |  **Download all datasets**<br>**Advanced filtering**|
+| Rodriguez Millán, Maria C.   | Cell 8   | 29   | +897<br>-483   | Cell 9   | 3   | **Fakenodo**<br>**Advanced filtering:**|
+| **TOTAL**  |    |    |    |    | 33 |  --  |
 
 > Se generaron numerosos commits debido a los inconvenientes que enfrentaron los integrantes del grupo al ejecutar Selenium de manera local. Como solución, las pruebas de Selenium se realizaron a través de GitHub Actions.
 
