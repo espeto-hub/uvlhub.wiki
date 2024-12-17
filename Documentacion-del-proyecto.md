@@ -193,8 +193,13 @@ Cada miembro del equipo será responsable de implementar las pruebas necesarias 
  - **Herramientas:** Selenium (testing de interfaz), Locust (testing de carga).
 
 ### Despliegue:
- El despliegue se realiza automáticamente utilizando
- - **Herramientas:**
+ Cuando se realiza una fusión en una pull request hacia la rama principal (main), nuestro sistema, mediante las acciones configuradas, genera automáticamente una nueva release. Esta release desencadena una acción adicional para crear la imagen de Docker correspondiente al código actualizado de la rama main.
+
+En el servidor de producción, existe un contenedor que monitorea constantemente la existencia de actualizaciones en dicha imagen. En caso de detectar una nueva versión, el contenedor apaga temporalmente el servicio en ejecución, lo reemplaza con el nuevo contenedor y procede a reiniciarlo, garantizando la continuidad del servicio con la última versión disponible.
+
+El uso de Tailscale automatiza la configuración de la red, utilizando autenticación basada en identidades como Google, Microsoft, GitHub, entre otros. Esto permite gestionar el acceso y las conexiones de manera eficiente y segura. 
+ 
+ - **Herramientas:** Servidor privado, Tailscale, GitHub Actions.  
 
 
 ## 4.2 Ejercicio de cambio propuesto
