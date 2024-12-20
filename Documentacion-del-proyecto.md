@@ -32,7 +32,7 @@ El siguiente documento tiene como objetivo sintetizar los aspectos clave del pro
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Work Item | 
 |----------          |-------|---------|-----|------|--------|-----------|
 | Castillejo Vela, Manuel   | 45  | 37  | +1914<br>-1590   | 8  | 4 | **Rate datasets/models**<br>**Fakenodo**   |
-| Domínguez Moreno, Jose Gonzalo   | 30   | 28  | +690<br>-568   | 10   | 4 |  **View User Profile**<br>**Advanced filtering**|
+| Domínguez Moreno, Jose Gonzalo   | 30   | 28  | +1478<br>-1201   | 11   | 4 |  **View User Profile**<br>**Advanced filtering**|
 | Gálvez López, Juan Pedro    | 60   | 334  | +22830<br>-3363   | 50   | 13  | **Bot integration**|
 | Pérez Lázaro, Francisco    | 47  | 59   | +2499<br>-1623   | 6  | 12 |  **Download all datasets**<br>**Advanced filtering**|
 | Rodriguez Millán, Maria C.   | 46   | 34   | +957<br>-855   | 14 | 4  | **Fakenodo**<br>**Advanced filtering:**|
